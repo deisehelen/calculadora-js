@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Calculadora</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="calculadora">
+    <div class="orelha esquerda"></div>
+    <div class="orelha direita"></div>
+
+    <div class="cabecalho-gato">
+      <span class="pata-emoji">🐾</span>
+      <button class="btn-limpar-hist" onclick="limparHistorico()" title="Limpar histórico">🗑️</button>
+    </div>
+    
+    <div id="historico" class="historico"></div>
+    
+    <input type="text" id="visor" placeholder="0" disabled>
+
+    <div class="botoes">
+      <button class="btn-acao" onclick="limpar()">C</button>
+      <button class="btn-acao" onclick="apagar()">⌫</button>
+      <button class="btn-operador" onclick="adicionar('/')">÷</button>
+      <button class="btn-operador" onclick="adicionar('*')">×</button>
+
+      <button onclick="adicionar('7')">7</button>
+      <button onclick="adicionar('8')">8</button>
+      <button onclick="adicionar('9')">9</button>
+      <button class="btn-operador" onclick="adicionar('-')">-</button>
+
+      <button onclick="adicionar('4')">4</button>
+      <button onclick="adicionar('5')">5</button>
+      <button onclick="adicionar('6')">6</button>
+      <button class="btn-operador" onclick="adicionar('+')">+</button>
+
+      <button onclick="adicionar('1')">1</button>
+      <button onclick="adicionar('2')">2</button>
+      <button onclick="adicionar('3')">3</button>
+      <button class="btn-igual" onclick="calcular()">=</button>
+
+      <button class="btn-operador" onclick="porcentagem()">%</button>
+      <button onclick="adicionar('0')">0</button>
+      <button onclick="adicionar('.')">.</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
